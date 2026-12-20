@@ -50,8 +50,7 @@ Experience
   Assistant Professor (tenure-track), Department of Finance and Economics, Aug 2023 - present <br>
   Founder-Director, Global Economy and Business Forum, Aug 2023 - present <br>
   Foster Fellow, Foster Center for Responsible Leadership, Aug 2026 - present <br>
-  Faculty Supervisor, SBU Bona Bridge HS Dual-Enrollment Program, Aug 2026 - present <br>
-   
+     
 * Fordham University - Graduate School of Arts and Sciences, New York, NY, USA <br>
   Graduate Research and Teaching Assistant to Prof. Dominick Salvatore, Aug 2018 - Jul 2023 <br>
   
@@ -206,6 +205,8 @@ Teaching Assistant to Prof. Dominick Salvatore for graduate courses in- <br>
 University and Department Services
 ======
 - At St. Bonaventure University <br>
+-- Foster Fellow, Foster Center for Responsible Leadership (2026 - present) <br>
+-- Faculty Supervisor, SBU Bona Bridge HS Dual-Enrollment Program (2026 - present) <br>
 -- Member, SBU Institutional Review Board (2025 - present) <br>
 -- Member, SBU Constitution Committee (2025 - present) <br>
 -- Member, Students Awards Committee (2025 - present) <br>
