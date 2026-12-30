@@ -37,10 +37,10 @@ Work in Progress - Books
 
 Work in Progress - Papers
 ======
+- **Fractional Trading, Loss Aversion, and Portfolio Choice: A Prospect Theory Model.** (w/ Erick W. Rengifo). <br>
 - **FinTech and Order Book Dynamics: Analyzing Liquidity and Volatility in Regular vs. Extended Market Hours.** (w/ Erick W. Rengifo). <br>
 - **Regime Identification in the Limit Order Book in the FinTech Era.** (w/ Rossen Trendafilov & Erick W. Rengifo). <br>
 - **FX Markets Order Book Dynamics and Technical Analysis During the Covid-19 Crisis.** (w/ Daniel Svogun). <br>
-- **The Impact of Fractional Trading on Risk Aversion and Wealth Allocation Behavior for Non-professional Investors under the Prospect Theory Framework.** (w/ Erick W. Rengifo). <br>
 - **ESG and Its Impact on Investor Sentiment.** (w/ Michael Gallagher & Erick W. Rengifo). <br>
 - **Bond ETF Performance During the COVID-19 Crisis.** (w/ Jay Surti). <br>
 
